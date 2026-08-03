@@ -13,4 +13,6 @@
 /tools/sourcehan-font-bundle-unity/Logs/
 /tools/sourcehan-font-bundle-unity/UserSettings/
 /tools/sourcehan-font-bundle-unity/*.log
+__pycache__/
+*.pyc
 *.log
