@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-CN",
+  "scope": "wisteria-character-screen",
+  "style": "忠实、自然、简体中文；专名暂采用音译，后续以统一术语表为准。",
+  "entries": [
+    {
+      "id": "character.wisteria.name",
+      "path": ["m_characters", 38, 1],
+      "source": "ウィステリア",
+      "target": "薇斯特莉娅",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.profile",
+      "path": ["m_character_profiles", 38, 2],
+      "source": "自分と炎以外、何も信用していない孤高の射手。\nその矢ひとつで戦況を大きく変えることから、一部では「戦神」とも呼ばれている。\n落ち着いた性格で、気配を消すことに長け、その結果、様々な人の「秘密」を知る機会が多い。\n冷静沈着で有言実行を貫き、部隊からの信頼も厚いが、無口ながら意外にユーモアのある一面も持つ。",
+      "target": "除自己与火焰之外，她不相信任何事物，是一位孤高的射手。\n她的一支箭便足以大幅改变战局，因此也被一部分人称作“战神”。\n她性格沉着，擅长隐匿气息，也因此常有机会知晓各种人的“秘密”。\n她冷静沉着、言出必行，深受部队信赖；虽然寡言，却意外地也有幽默的一面。",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.title",
+      "path": ["m_character_profiles", 38, 3],
+      "source": "赤焔の弓使い",
+      "target": "赤焰弓使",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.like",
+      "path": ["m_character_profiles", 38, 4],
+      "source": "たき火をじっと見つめていること",
+      "target": "静静凝望篝火",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.dislike",
+      "path": ["m_character_profiles", 38, 5],
+      "source": "糸が切れること",
+      "target": "弓弦断裂",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.quote",
+      "path": ["m_character_profiles", 38, 7],
+      "source": "私が信じるのは、ただ炎と\nこの矢だけ。さあ、焼き尽くそう",
+      "target": "我所相信的，唯有火焰与\n这支箭。来吧，将一切燃尽。",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.skin.basic.name",
+      "path": ["m_character_skins", 80, 4],
+      "source": "ウィステリア基本コスチューム",
+      "target": "薇斯特莉娅基础服装",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.skin.work.name",
+      "path": ["m_character_skins", 81, 4],
+      "source": "ウィステリアおしごと時基本コスチューム",
+      "target": "薇斯特莉娅工作时基础服装",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.skin.basic.description",
+      "path": ["m_character_skins", 80, 5],
+      "source": "ウィステリアの基本コスチュームです。",
+      "target": "薇斯特莉娅的基础服装。",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.skin.work.description",
+      "path": ["m_character_skins", 81, 5],
+      "source": "ウィステリアの基本コスチュームです。",
+      "target": "薇斯特莉娅的基础服装。",
+      "runtime": false
+    },
+    {
+      "id": "character.wisteria.skin.basic.flavor",
+      "path": ["m_character_skins", 80, 6],
+      "source": "炎のように揺るがぬ意志で、\n私は射抜く。逃がしはしない",
+      "target": "怀着如火焰般坚定不移的意志，\n我将一箭射穿。绝不会让你逃掉。",
+      "runtime": true
+    },
+    {
+      "id": "character.wisteria.skin.work.flavor",
+      "path": ["m_character_skins", 81, 6],
+      "source": "炎のように揺るがぬ意志で、\n私は射抜く。逃がしはしない",
+      "target": "怀着如火焰般坚定不移的意志，\n我将一箭射穿。绝不会让你逃掉。",
+      "runtime": false
+    },
+    {
+      "id": "world.union.milesgard",
+      "path": ["m_union_types", 0, 1],
+      "source": "ミレスガルド",
+      "target": "米雷斯加尔德",
+      "runtime": true
+    },
+    {
+      "id": "ui.passion",
+      "path": ["m_buff_types", 129, 1],
+      "source": "情熱",
+      "target": "热情",
+      "runtime": true
+    },
+    {
+      "id": "ui.faction-label",
+      "path": null,
+      "source": "勢力",
+      "target": "阵营",
+      "runtime": true
+    },
+    {
+      "id": "ui.stance-label",
+      "path": null,
+      "source": "スタンス",
+      "target": "站位",
+      "runtime": true
+    },
+    {
+      "id": "ui.stance-back",
+      "path": null,
+      "source": "バック",
+      "target": "后排",
+      "runtime": true
+    },
+    {
+      "id": "ui.weapon-label",
+      "path": null,
+      "source": "武器",
+      "target": "武器",
+      "runtime": true
+    },
+    {
+      "id": "ui.armor-label",
+      "path": null,
+      "source": "防具",
+      "target": "防具",
+      "runtime": true
+    },
+    {
+      "id": "ui.armor-mantle",
+      "path": null,
+      "source": "マント",
+      "target": "斗篷",
+      "runtime": true
+    }
+  ]
+}
+

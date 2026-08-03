@@ -1,0 +1,16 @@
+/.venv/
+**/bin/
+**/obj/
+/backups/
+/build/
+/downloads/
+/staging/
+/translations/zh-CN.partial.json
+/translations/zh-CN.full.json
+/tools/ilspycmd/
+/tools/sourcehan-font-bundle-unity/
+/tools/sourcehan-font-bundle-unity/Library/
+/tools/sourcehan-font-bundle-unity/Logs/
+/tools/sourcehan-font-bundle-unity/UserSettings/
+/tools/sourcehan-font-bundle-unity/*.log
+*.log
